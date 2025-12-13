@@ -1,12 +1,8 @@
-import ReactLenis, { useLenis } from 'lenis/react'
+import ReactLenis from 'lenis/react'
 import { motion } from 'motion/react'
 import ParallaxText from './components/ParallaxText'
 
 function App() {
-
-  const lenis = useLenis((lenis) => {
-    console.log(lenis)
-  })
 
   return (
     <>
